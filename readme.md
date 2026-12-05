@@ -1,2 +1,3 @@
 1) this project is going better, i am understanding the use of def commands though still vague and i am unable to explain how to construct it properly, but i am able to do it with correlating maths with it
 2) i am also comfortable in using loops inside loops, though even here i am not able to properly have a top down thinking to where stuff needs to go like planning, rather i am just building as it goes along
+3) my second session has gone much better, i have learnt a better of using the lines in order, anyways this session went much better than morning and i am learning more, but i still doubt my ability to fully build end to end, though thats a concern for the future.
